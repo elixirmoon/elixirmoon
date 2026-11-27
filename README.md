@@ -1,16 +1,13 @@
-## Hi there 👋
+# Lara Ilamaran
 
-<!--
-**elixirmoon/elixirmoon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS & Mathematics student.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** C++, Python
+- **Frontend:** HTML, CSS, JavaScript
+- **Projects:**
+  - [Portfolio](https://moon.is-a.dev/)
+  - [C++ Practice](https://github.com/elixirmoon/cplusplus)
+- **Connect:**
+  - [GitHub](https://github.com/elixirmoon)
+  - [LinkedIn](https://www.linkedin.com/in/larailamaran)
+  - elixir.moon.me@gmail.com
